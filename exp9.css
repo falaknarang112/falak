@@ -1,0 +1,12 @@
+/* External CSS */
+p {
+    color: blue;        /*Element Selector*/
+}
+
+.text {
+    color: green;       /*Class Selector*/
+}
+
+#special {
+    color: red;         /* ID selector*/
+}

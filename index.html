@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Rule Precedence & Specificity</title>
+
+    <!--External CSS File-->
+    <link rel="stylesheet" href="exp9.css">
+
+    <!--* CSS-->
+    <style>
+        p { color: brown; }             /** Element selector*/
+        .text { color: purple;}         /*Internal class selector*/
+        #special{ color:orange;}        /* ID selector*/
+    </style>
+</head>
+<body>
+    <h2> CSS Rule Precedence Demo</h2>
+
+    <!--1- Element selector only-->
+    <p>This paragragh uses a <b>Element</b> selector.</p>
+
+    <!--2- Class selector-->
+    <p class="text">This paragraph uses a <b>class</b> selector.</p>
+
+    <!--3-ID selector-->
+    <p id="special">This paragragh uses an <b>ID</b>slector.</p>
+
+    <!--4- Inline style overrides all-->
+    <p id="special" class="text" style="color: pink;">
+        This paragraph has <b>inline CSS</b>(highest priority).
+    </p>
+
+</body>
+</html>
